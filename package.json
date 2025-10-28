@@ -1,0 +1,7 @@
+{
+  "name": "kommo-proxy",
+  "version": "1.0.0",
+  "description": "Backend proxy para Kommo CRM",
+  "main": "api/kommo-leads.js",
+  "license": "MIT"
+}
